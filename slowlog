@@ -1,0 +1,14 @@
+#!/bin/bash
+
+# Define the screen session name
+SCREEN_NAME="app34From52"
+
+# Check if the screen session is running
+if ! screen -list | grep -q "$SCREEN_NAME"; then
+    echo "Screen session '$SCREEN_NAME' is not running. Starting a new session..."
+    # Create a new detached screen session and run the PHP script
+    screen -dmS "$SCREEN_NAME" /usr/bin/sh /www/wwwroot/processk34fromk52Screen.sh
+else
+    echo "Screen session '$SCREEN_NAME' is already running."
+fi
+ 
